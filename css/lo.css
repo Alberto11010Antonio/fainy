@@ -1,0 +1,365 @@
+/* css/style.css */
+:root {
+    --primary-yellow: #161615;
+    --secondary-yellow: #FFED4E;
+    --dark-black: #1A1A1A;
+    --light-black: #2D2D2D;
+    --text-light: #c2b9b9;
+    --text-dark: #f8f8f8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--dark-black);
+    color: var(--text-light);
+    min-height: 100vh;
+}
+
+/* Layout Principal */
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Menu Lateral */
+.sidebar {
+    width: 250px;
+    background: var(--light-black);
+    color: var(--text-light);
+    position: fixed;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 3px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+    padding: 20px;
+    text-align: center;
+    background: var(--primary-yellow);
+    color: var(--dark-black);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.menu {
+    padding: 20px 0;
+}
+
+.menu-item {
+    padding: 12px 20px;
+    color: var(--text-light);
+    text-decoration: none;
+    display: block;
+    transition: all 0.3s;
+    border-left: 4px solid transparent;
+}
+
+.menu-item:hover {
+    background: rgba(255, 215, 0, 0.1);
+    color: var(--primary-yellow);
+    border-left: 4px solid var(--primary-yellow);
+}
+
+.menu-item.active {
+    background: rgba(255, 215, 0, 0.2);
+    color: var(--primary-yellow);
+    border-left: 4px solid var(--primary-yellow);
+}
+
+.menu-item i {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Conteúdo Principal */
+.main-content {
+    flex: 1;
+    margin-left: 250px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.header {
+    background: var(--primary-yellow);
+    color: var(--dark-black);
+    padding: 15px 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+/* Cards */
+.card {
+    background: var(--light-black);
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    color: var(--text-light);
+}
+
+.card-header {
+    background: rgba(8, 8, 7, 0.2);
+    border-bottom: 1px solid var(--primary-yellow);
+    padding: 15px 20px;
+    font-weight: bold;
+    color: var(--primary-yellow);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* Botões */
+.btn-primary {
+    background-color: var(--primary-yellow);
+    border-color: var(--primary-yellow);
+    color: var(--dark-black);
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-yellow);
+    border-color: var(--secondary-yellow);
+    color: var(--dark-black);
+}
+
+.btn-outline-primary {
+    border-color: var(--primary-yellow);
+    color: var(--primary-yellow);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-yellow);
+    border-color: var(--primary-yellow);
+    color: var(--dark-black);
+}
+
+/* Formulários */
+.form-control, .form-select {
+    background-color: var(--dark-black);
+    border: 1px solid var(--primary-yellow);
+    color: var(--text-light);
+    border-radius: 4px;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: var(--dark-black);
+    border-color: var(--secondary-yellow);
+    color: var(--text-light);
+    box-shadow: 0 0 0 0.2rem rgba(255, 215, 0, 0.25);
+}
+
+/* Tabelas */
+.table {
+    color: var(--text-light);
+    background: var(--light-black);
+}
+
+.table th {
+    border-color: var(--primary-yellow);
+    color: var(--primary-yellow);
+    background: rgba(255, 215, 0, 0.1);
+}
+
+.table td {
+    border-color: var(--light-black);
+    vertical-align: middle;
+}
+
+/* Modal */
+.modal-content {
+    background-color: var(--light-black);
+    color: var(--text-light);
+    border: 1px solid var(--primary-yellow);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--primary-yellow);
+    background: rgba(255, 215, 0, 0.1);
+}
+
+.modal-footer {
+    border-top: 1px solid var(--primary-yellow);
+}
+
+/* Invoice */
+.invoice {
+    background: white;
+    color: var(--text-dark);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.invoice-header {
+    border-bottom: 2px solid var(--primary-yellow);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+
+.invoice-items {
+    margin: 20px 0;
+}
+
+.invoice-total {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--dark-black);
+    border-top: 2px solid var(--primary-yellow);
+    padding-top: 10px;
+}
+
+/* Status */
+.status-paid {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 70px;
+    }
+    
+    .sidebar .menu-item span {
+        display: none;
+    }
+    
+    .main-content {
+        margin-left: 70px;
+    }
+    
+    .logo span {
+        display: none;
+    }
+}
+/* css/style.css - Adicione ao final do arquivo */
+
+/* Notificações */
+.notification {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Cards de serviço - efeito hover */
+.service-card {
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-yellow);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+}
+
+/* Botões */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* Placeholder de serviço */
+.service-placeholder {
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-placeholder {
+    background: var(--primary-yellow) !important;
+}
+
+.service-card:hover .service-placeholder i {
+    color: var(--dark-black) !important;
+}
+
+/* Modal backdrop escuro */
+.modal-backdrop.show {
+    opacity: 0.8;
+}
+
+/* Melhorar a visibilidade dos placeholders */
+::placeholder {
+    color: #999 !important;
+}
+
+/* Ajustes para o select */
+.form-select:focus {
+    border-color: var(--primary-yellow);
+    box-shadow: 0 0 0 0.2rem rgba(255, 215, 0, 0.25);
+}
+
+/* Ajustes para inputs number */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    opacity: 1;
+    height: auto;
+}
+
+/* Melhorar a legibilidade das tabelas */
+.table-hover tbody tr:hover {
+    background-color: rgba(255, 215, 0, 0.1);
+}
+
+/* Badges */
+.badge {
+    font-weight: 500;
+}
+
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 70px;
+    }
+    
+    .sidebar .menu-item span {
+        display: none;
+    }
+    
+    .main-content {
+        margin-left: 70px;
+    }
+    
+    .logo span {
+        display: none;
+    }
+    
+    .card-body {
+        padding: 15px;
+    }
+    
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+}
